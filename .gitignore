@@ -1,0 +1,14 @@
+# Rust build and distribution
+/target/
+/dist/
+*.rs.bk
+
+# Local toolchain and development files
+/.tools/
+/.vs/
+/.idea/
+*.log
+
+# Windows Explorer
+Thumbs.db
+Desktop.ini
